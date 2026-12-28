@@ -1,0 +1,13 @@
+student_id,name,math,reading,writing
+S001,Ava,88,92,90
+S002,Liam,76,81,79
+S003,Mia,95,91,97
+S004,Noah,64,70,68
+S005,Emma,83,,86
+S006,Oliver,59,62,55
+S007,Sophia,72,75,78
+S008,Ethan,90,87,89
+S009,Isabella,68,72,74
+S010,Lucas,81,79,84
+S011,Amelia,,89,91
+S012,James,45,53,60
